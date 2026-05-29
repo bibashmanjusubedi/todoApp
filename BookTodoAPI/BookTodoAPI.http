@@ -1,0 +1,6 @@
+@BookTodoAPI_HostAddress = http://localhost:5011
+
+GET {{BookTodoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
